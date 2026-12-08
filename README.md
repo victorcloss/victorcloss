@@ -23,10 +23,10 @@ Open to **junior and internship roles** in backend, data and software developmen
 
 ## Stack
 
-**Languages:** Python, Java, C, C++, SQL, JavaScript
-**Backend and data:** Spring Boot, pandas, Dash, Plotly, SQLAlchemy, PostgreSQL
-**Tools:** Git, Linux, JUnit 5, Mockito
-**Spoken:** Portuguese (native), English (fluent), Spanish (intermediate)
+- **Languages:** Python, Java, C, C++, SQL, JavaScript
+- **Backend and data:** Spring Boot, pandas, Dash, Plotly, SQLAlchemy, PostgreSQL
+- **Tools:** Git, Linux, JUnit 5, Mockito
+- **Spoken:** Portuguese (native), English (fluent), Spanish (intermediate)
 
 ## Contact
 
