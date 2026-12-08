@@ -30,4 +30,4 @@ Open to **junior and internship roles** in backend, data and software developmen
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/victor-closs) · victor_closs@icloud.com
+[Portfolio](https://victorcloss.github.io) · [LinkedIn](https://www.linkedin.com/in/victor-closs) · victor_closs@icloud.com
